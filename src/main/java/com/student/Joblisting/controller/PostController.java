@@ -19,6 +19,7 @@ public class PostController {
 
     @GetMapping("/count")
     public long count() {
+
         return repo.count();
     }
 
